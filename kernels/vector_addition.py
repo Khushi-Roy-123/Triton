@@ -136,5 +136,8 @@ if __name__ == "__main__":
 
     # Only run benchmark if explicitly requested
     import sys
+    from pathlib import Path
     if len(sys.argv) > 1 and sys.argv[1] == "--benchmark":
-        benchmark.run(save_path='.', print_data=False)
+        save_dir = Path(__file__).resolve().parent.parent / "benchmarks"
+        save_dir.mkdir(parents=True, exist_ok=True)
+        benchmark.run(save_path=str(save_dir), print_data=False)

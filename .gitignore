@@ -1,0 +1,14 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+
+# Triton / benchmark scratch
+.triton/
+benchmarks/results.html
+
+# OS / Editor
+.DS_Store
+.vscode/
