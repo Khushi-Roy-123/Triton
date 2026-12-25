@@ -8,3 +8,8 @@ venv/
 # Triton / benchmark scratch
 .triton/
 benchmarks/results.html
+
+# Packaging
+*.egg-info/
+build/
+dist/
